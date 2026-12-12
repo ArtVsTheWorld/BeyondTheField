@@ -1,13 +1,13 @@
 {
-  "format": 2,
-  "version": "1.0.46",
+  "version": "1.0.48",
+  "tag": "fbmm-v1.0.48",
   "repository": "ArtVsTheWorld/DynastyCOT",
-  "revision": "bef29fe9f6da128ee019237d3bdfe2f3e2fbcfc2",
+  "revision": "c04a88407aa86f8b2014a3bd84811d2df0366c2d",
   "modulePath": "Modules/DynastyEnhancer",
-  "archive": "BeyondTheField-1.0.46.zip",
-  "archiveSha256": "75e5fcb8e1eebfa89c1a5d4ca34199c08af8a89af4f4332201bed8373902f9fb",
-  "dllSha256": "1dd3b08a3937745951ded55ec677f0105772354b23bad6f85ae0ea87305eccad",
-  "playerGuideSha256": "9bc7cb375114c56d59ac89336f3c339e2a43e9fa0040ae9a85d474355a6158f0",
-  "fourFileZip": true,
-  "publicBaseline": "1.0.43"
+  "distribution": "FB MM Game DLL",
+  "archive": "BeyondTheField-1.0.48-FBMM.zip",
+  "archiveSha256": "9694005dc0320408f52dfa2bef5f3c8e9abb7d85ef892c31b1ecb8e2c2ca5a12",
+  "dllSha256": "3de5327e19d0c73a86a685d55f7bcdabce815bff9e3c3a130f9a90b435c670f7",
+  "publicBaseline": "1.0.46",
+  "verification": "BeyondTheField-1.0.48-verification.json"
 }

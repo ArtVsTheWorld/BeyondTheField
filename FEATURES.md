@@ -1,4 +1,6 @@
-# Ace’s Beyond the Field 1.0.46
+# Ace’s Beyond the Field 1.0.48
+
+FB MM native Game DLL edition. Install through Game DLLs; see README.txt.
 
 ## Read the news in your Dynasty
 
@@ -44,4 +46,4 @@ Open **Stats & Records > Player Analytics**, choose a school and pick a finished
 
 Week 0 appears after you reach Week 1. Season uses completed weeks. With one graded game, the weekly and season grades match. The fictional **@GPIndex** account can highlight position leaders and standout players or teams in Social Media.
 
-This module works on its own. In a Dynasty with several coaches, the checked view is the owner's school. Switching to another coach's perspective and keeping Notes private to each coach still have limits. Support for certain AIO 1.4.1, TeamBuilder and Dynasty Extensions screens depends on the version and menu. Some card, Notes and grade layouts still need an in-game check. See **BeyondTheField-Player-Guide.pdf** in the ZIP for pictures and help.
+This module works on its own. In a Dynasty with several coaches, the checked view is the owner's school. Switching to another coach's perspective and keeping Notes private to each coach still have limits. Support for certain AIO 1.4.1, TeamBuilder and Dynasty Extensions screens depends on the version and menu. Some card, Notes and grade layouts still need an in-game check.
